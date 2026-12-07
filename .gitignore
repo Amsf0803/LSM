@@ -87,3 +87,40 @@ htmlcov/
 *.log
 *.tmp
 *.bak
+# Datos, caché, trabajos y versiones de modelos de la página local
+web_data/*
+# Tomas confirmadas de LSM y nombres de sus etiquetas: compartir con el equipo.
+!web_data/datasets/
+web_data/datasets/*
+!web_data/datasets/lsm/
+web_data/datasets/lsm/*
+!web_data/datasets/lsm/*/
+web_data/datasets/lsm/*/*
+!web_data/datasets/lsm/*/*.npz
+!web_data/datasets/lsm_frases/
+web_data/datasets/lsm_frases/*
+!web_data/datasets/lsm_frases/*/
+web_data/datasets/lsm_frases/*/*
+!web_data/datasets/lsm_frases/*/*.npz
+!web_data/vocabulary/
+web_data/vocabulary/*
+!web_data/vocabulary/lsm.json
+!web_data/vocabulary/lsm_frases.json
+# Pesos de las versiones web de LSM (excepcion a *.keras).
+!/models/lsm/*/model.keras
+# Numeric complementary classifier required by geometric-expert model versions.
+!/models/lsm/*/geometry_forest.npz
+models/dgs/
+models/asl/
+models/jsl/
+models/csl/
+models/lsf/
+models/libras/
+
+# Credenciales administrativas locales y ejemplos retirados
+web_data/admin/
+web_data/trash/
+
+# Índice local de metadatos (caché para arrancar rápido; se regenera solo)
+models/*/.metadata_index.json
+models/*/.metadata_index.json.tmp
